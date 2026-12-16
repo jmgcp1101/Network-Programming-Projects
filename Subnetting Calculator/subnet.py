@@ -4,7 +4,7 @@ import msvcrt
 def main():
     print("Subnetting Calculator")
 
-    ip_address = input("Enter IP Address: ")
+    ip_address = input("Enter Network Address: ")
     ip1, ip2, ip3, ip4 = map(int, ip_address.split("."))
 
     hn = int(input("Enter Number of Hosts: "))
